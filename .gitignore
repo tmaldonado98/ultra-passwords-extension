@@ -1,6 +1,6 @@
-./web-ext-artifacts
-./node_modules
-./dist
-./public
+/web-ext-artifacts
+/node_modules
+/dist
+/public
 *.png
 *.zip

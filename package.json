@@ -1,0 +1,20 @@
+{
+  "name": "ultra-strong-passwords-extension",
+  "version": "2.0.1",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "firefox.ext.build": "web-ext build --source-dir ./"
+  },
+  "author": "TM Technologies",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "run-func": "^3.0.0"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5",
+    "web-ext": "^8.9.0"
+  }
+}
